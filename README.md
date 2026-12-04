@@ -4,4 +4,5 @@
 исходники — в отдельном репозитории.
 
 - **PDF:** [logic-notes.pdf](logic-notes.pdf)
+- **Упражнения:** [logic-exercises.pdf](logic-exercises.pdf)
 - **Страница:** https://vdolgorukov.github.io/logic-notes-pdf/
